@@ -2,7 +2,7 @@
 
 **Electronics student. Embedded, IoT or VLSI? Still routing.**
 
-This is the source for my portfolio: **https://baleshwarece-jpg.github.io**
+This is the source for my portfolio: **https://baleshwarece-jpg.github.io/Baleshwar_Singh/**
 
 I'm in second-year ECE at Dayananda Sagar College of Engineering, Bangalore, and Avionics Lead at Team Cygnus.
 
